@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        /* General CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #222;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #00d4ff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #00d4ff;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #222, #444);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #00d4ff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #00bcd4;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #008fa1;
+        }
+
+        /* Common Section */
+        section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        /* About Section */
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Skills using Flexbox */
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: white;
+            padding: 20px 35px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+            font-weight: bold;
+        }
+
+        /* Projects using CSS Grid */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .project h3 {
+            margin-bottom: 12px;
+            color: #008fa1;
+        }
+
+        /* Contact Form */
+        .contact form {
+            max-width: 450px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        #message {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* E-commerce Section */
+        .shop {
+            background: #e8faff;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .product {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product .emoji {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .product h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #008fa1;
+            font-weight: bold;
+            margin: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Responsive Navigation */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 40px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>MyPortfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <div class="hero" id="home">
+        <h1>Hello, I'm <span>Vidhi!</span></h1>
+        <p>Web Developer | Programmer | Student</p>
+        <a href="#about" class="btn">Know More</a>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a passionate web development student.
+            I enjoy creating websites using HTML, CSS and JavaScript.
+            My goal is to become a skilled software developer
+            and build useful real-world applications.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">React</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>A personal website created using HTML and CSS.</p>
+            </div>
+
+            <div class="project">
+                <h3>Online Shopping</h3>
+                <p>An e-commerce website for displaying products.</p>
+            </div>
+
+            <div class="project">
+                <h3>Student Management</h3>
+                <p>A website to manage student information.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- E-commerce Landing Page -->
+    <section class="shop" id="shop">
+        <h2>Our Online Store</h2>
+        <p>Explore our latest products!</p>
+
+        <br>
+
+        <div class="products">
+
+            <div class="product">
+                <div class="emoji">👕</div>
+                <h3>Stylish T-Shirt</h3>
+                <p>Comfortable cotton T-shirt.</p>
+                <div class="price">₹499</div>
+                <button class="btn" onclick="buyProduct('T-Shirt')">
+                    Buy Now
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="emoji">👟</div>
+                <h3>Sports Shoes</h3>
+                <p>Comfortable running shoes.</p>
+                <div class="price">₹999</div>
+                <button class="btn" onclick="buyProduct('Sports Shoes')">
+                    Buy Now
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="emoji">⌚</div>
+                <h3>Smart Watch</h3>
+                <p>Modern smartwatch.</p>
+                <div class="price">₹1499</div>
+                <button class="btn" onclick="buyProduct('Smart Watch')">
+                    Buy Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <form onsubmit="return validateForm()">
+
+            <input type="text" id="name"
+                   placeholder="Enter your name">
+
+            <input type="email" id="email"
+                   placeholder="Enter your email">
+
+            <textarea id="msg" rows="5"
+                      placeholder="Enter your message"></textarea>
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript Form Validation -->
+    <script>
+
+        function validateForm() {
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let msg = document.getElementById("msg").value.trim();
+
+            let message = document.getElementById("message");
+
+            if (name === "" || email === "" || msg === "") {
+                message.style.color = "red";
+                message.innerHTML = "Please fill all the fields!";
+                return false;
+            }
+
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                message.style.color = "red";
+                message.innerHTML = "Please enter a valid email!";
+                return false;
+            }
+
+            message.style.color = "green";
+            message.innerHTML = "Form submitted successfully!";
+
+            return false;
+        }
+
+        // E-commerce Buy Button
+        function buyProduct(productName) {
+            alert("You selected: " + productName);
+        }
+
+    </script>
+
+</body>
+</html>
